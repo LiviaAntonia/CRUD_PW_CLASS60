@@ -66,7 +66,7 @@ function mostrarLista() {
 
         botaoEditar.innerText = "Editar";
 
-        botaoEditar.addEventListener("click"
+        botaoEditar.addEventListener("click" 
 
             , function () {
 
